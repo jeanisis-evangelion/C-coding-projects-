@@ -1,7 +1,7 @@
-### C-coding-projects-
+#### C-coding-projects-
 This is a repo meant for tracking daily coding projects during the holidays :) .
 
-## Games:
+# Games:
 - **Hangman** : word list loaded from a file, with strings, std::vector and basic I/O.
 - **Wordle** : dictionary file, feedback coloring with ANSI codes, and a solver.
 - **Uno** : deck handling and std::shuffle
@@ -25,14 +25,14 @@ This is a repo meant for tracking daily coding projects during the holidays :) .
 - **Expression calculator with variables** : tokenizer, recursive-descent parser, and an AST using unique_ptr.
 - **Caesar / Vigenère / frequency-analysis cracker** : crack the ciphers you wrote.
 
-## How to :
+# How to :
 - **Research** : use Google , stack overflow or any other document on the topic and the libraries to be used in the project ( No AI )
 - **Visualize** : write down the layout of the project and all it’s requirements ( how to explore each problem , etc…) 
 - **Code** : write initial drafts , do not worry about writing awful code 
 - **Test** : write test cases for your program , find problems and bugs and fix them
 - **Clean up** : organize your code 
 
-## Compiling modes for testing :
+# Compiling modes for testing :
 - **Debug** : while writing code
   <g++ -std=c++20 -g -O0 -Wall -Wextra -Wpedantic yourfile >
   
