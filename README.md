@@ -34,16 +34,28 @@ This is a repo meant for tracking daily coding projects during the holidays :) .
 
 ## Compiling modes for testing :
 - **Debug** : while writing code
-  <g++ -std=c++20 -g -O0 -Wall -Wextra -Wpedantic yourfile >
   
-- **Sanitize** : memory bugs 
-  <g++ -std=c++20 -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer your file >
+```
+  g++ -std=c++20 -g -O0 -Wall -Wextra -Wpedantic yourfile 
+```
+  
+- **Sanitize** : memory bugs
+
+```
+  g++ -std=c++20 -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer your file 
+```
 
 - **Release** : for simulations, plots or anything that is timed
-  <g++ -std=c++20 -O2 -DNDEBUG yourfile >
+
+```
+  g++ -std=c++20 -O2 -DNDEBUG yourfile 
+```
 
 - **Strict** : cleaning up code before calling the end of a project
-  <g++ -std=c++20 -g -O0 -Wall -Wextra -Wpedantic -Werror -Wconversion -Wshadow -Wold-style-cast yourproject>
+
+```
+  g++ -std=c++20 -g -O0 -Wall -Wextra -Wpedantic -Werror -Wconversion -Wshadow -Wold-style-cast yourproject
+```
 
 ## Which mode when :
 **While writing code**: debug.
