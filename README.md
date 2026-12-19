@@ -42,7 +42,7 @@ This is a repo meant for tracking daily coding projects during the holidays :) .
 - **Sanitize** : memory bugs
 
 ```
-  g++ -std=c++20 -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer your file 
+  g++ -std=c++20 -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer yourfile 
 ```
 
 - **Release** : for simulations, plots or anything that is timed
@@ -58,10 +58,10 @@ This is a repo meant for tracking daily coding projects during the holidays :) .
 ```
 
 ## Which mode when :
-**While writing code**: debug.
-**Before moving on**: sanitize, then strict.
-**Anything you time or plot**: release.
-**A segfault you can't explain**: sanitize first, then debug with gdb or lldb.
+-**While writing code**: debug.
+-**Before moving on**: sanitize, then strict.
+-**Anything you time or plot**: release.
+-**A segfault you can't explain**: sanitize first, then debug with gdb or lldb.
 
 ( A makefile will be made to easily switch between modes ) 
 
